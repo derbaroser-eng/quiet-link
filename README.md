@@ -27,8 +27,10 @@ of what it found. No account, no analytics, no network calls.
   `popup.html` CSS.
 
 ## Tests
+Archive-parity tests need Python 3 on PATH (`python` on Windows, `python3` elsewhere).
+Set `QUIET_LINK_PYTHON` to use a different interpreter.
 ```
-npm test          # node --test -> 19/19 pass
+npm test          # node --test -> all tests pass (27/27 at v1.0.0)
 node verify.mjs   # manifest + files + core smoke integration -> exit 0
 ```
 
